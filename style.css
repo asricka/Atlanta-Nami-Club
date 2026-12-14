@@ -34,7 +34,7 @@ header{
         "navbar navbar"
         "body body"
         "footer footer";
-    margin-bottom: 1fr;
+    margin-bottom: 0;
 }
 
 
@@ -190,6 +190,9 @@ header{
         text-align: center;
         background-color: #8cc540;
         padding: 15px;
+        p{
+            text-align: left;
+        }
     }
 
     .nami_walks{
@@ -204,6 +207,9 @@ header{
         text-align: center;
         background-color: #8cc540;
         padding: 15px;
+        p{
+            text-align: left;
+        }
     }
 
     .podcasts{
@@ -218,6 +224,9 @@ header{
         text-align: center;
         background-color: #8cc540;
         padding: 15px;
+        p{
+            text-align: left;
+        }
     }
 
     @media screen and (max-width: 850px){
@@ -469,7 +478,7 @@ header{
     margin-right: 10%;
     display: flex;
     flex-direction: row;
-    overflow:scroll;
+    overflow: scroll;
     white-space: nowrap;
     /* align-content: center; */
     
@@ -853,7 +862,7 @@ p{
     }
 }
 
-
+/* 
 .footer{
     grid-area: footer;
     background-color: #242323;
@@ -861,9 +870,9 @@ p{
     text-align: center;
     padding: 10px;
     position: sticky;
-    /* height: 100px; */
+
     width: 100vw;
-    /* bottom: 0; */
+
     ul{
         list-style: none;
         overflow: hidden;
@@ -896,18 +905,18 @@ p{
             "Socials Socials";
     }
     .logo_footer{
-        /* align-items: center; */
+
         grid-column: 1;
         grid-row: 4;
         align-self: center;
-        /* float: left; */
+
         grid-area: NAMITag;
     }
-    .socials{
+    .socialss{
         grid-area: Socials;
         grid-column: -1;
         grid-row: 7;
-        /* align-items: center; */
+
         i{
             padding: 5px;
         }
@@ -1009,18 +1018,22 @@ p{
             color: #ffffff;
         }
     }
-}
+} */
 
 .footeralt{
     grid-area: footer;
-    bottom: 0;
-    background-color: #0c499c;
-    height: 400px;
+    /* bottom: 0; */
+    background-color: #002878;
+    /* height:fit-content */
     /* align-content: center; */
-    overflow: hidden;
+    /* overflow: hidden; */
     /* padding: 30px; */
     /* padding: 50px; */
-    form{
+    z-index: 0;
+    
+
+    form{ 
+        
         h2{
             font-size: 20px;
             color: #000000;
@@ -1033,12 +1046,12 @@ p{
         border-radius: 15px;
         border-color: #242323;
         width: 50%;
+
         text-align: center;
         margin-left: 25%;
         background-color: #c2dbeb;
-        /* .newsFormBoxTitle{
-            padding: 20px;
-        } */
+        padding-bottom: 3px;
+
        input[type=text]{
         align-items: left;
         width: 80%;
@@ -1052,13 +1065,13 @@ p{
        }
        input[type=submit]{
         width: 20%;
-
         background-color: #d28e00;
        }
-    }
+    } 
+
     .infoiii{
-        /* text-align: center; */
-        padding-top: 40px;
+        text-align: center;
+        /* padding-top: 40px; */
         /* align-content: center; */
         /* margin-left: 0; */
     }
@@ -1086,32 +1099,37 @@ p{
         cursor: pointer;
         text-decoration: underline;
     }
-}
-    .flogo{
-        float: left;
-        z-index: 0;
-        position: absolute;
-        height: 300px;
-        opacity: 0.07;
-        align-items: center;
-    }
     .socials{
         float: right;
 
-        /* margin-top: 100%; */
-        bottom: 0;
-        /* padding-bottom: 0; */
+        /* margin-top: 0%; */
+        top: 0;
+        /* padding-bottom: 0   ; */
 
         ul{
             padding-right: 0;
         }
         li{
             display: inline-block;
-        
         }
         a{
             text-decoration: none;
             cursor: pointer;
         }
     }
+    .flogo{
+        img{
+        float: left;
+        z-index: -1;
+        position: absolute;
+        opacity: 0.3;
+        align-items: center;
+        height: 300px;
+
+        }
+    }
+
+}
+
+    
 
