@@ -1070,6 +1070,7 @@ p{
 
     .infoiii{
         text-align: center;
+        padding-top: 20px;
         ul{
             list-style: none;
             display: inline-block;
@@ -1086,12 +1087,12 @@ p{
             text-decoration: underline;
         }
         .socials{
-
+            top: 0;
             ul{
-
+                display: inline-block;
             }
             li{
-                display: inline-block;
+                display: block;
             }
             a{
                 text-decoration: none;
