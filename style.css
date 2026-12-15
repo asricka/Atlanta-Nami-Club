@@ -163,7 +163,43 @@ header{
 
 }
 .sec2{
-    background-color: #ffffff;
+   
+    .timeline{
+        background-color: #ffffff;
+        height: 70vh;
+        margin-left:5%;
+        display:flex;
+        flex-direction: row;
+        overflow:auto;
+        white-space: nowrap;
+
+        
+        .yearBoxTop{
+            width: 30%;
+            
+            background-color: #a1bffc;
+            text-overflow: wrap;
+            /* margin-left: 7%; */
+            margin-right: 7%;
+            /* height: 20.3%; */
+            text-align: left;
+            /* background-color:#c2dbeb; */
+            h3{
+                color: #000000;
+                float: left;
+                top: 0;
+            }
+            p{
+                color: #000000;
+                /* align-content: center; */
+            }
+            /* position: relative; */
+            /* top: 25%; */
+            /* transform: translate(-50%,-50%); */
+        }
+
+        
+    }
 }
 .sec3{
     .programming{
@@ -500,10 +536,7 @@ header{
             text-align: left;
         }
     }
-    }
-    
-
-    
+    }  
 }
 .banner_img{
     width: 100%;
