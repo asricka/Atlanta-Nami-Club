@@ -1103,17 +1103,16 @@ form{
     
 
     .infoiii{
-        /* text-align: center; */
         padding-top: 20px;
         display: flex;
-        /* margin-left: 30%; */
-        /* transform: translate(-50%,-50%); */
-        /* float: center; */
+
+        padding-left: 30%;
         ul{
             list-style: none;
             display: inline-block;
+            /* width: 30%; */
             /* padding-left: 10%; */
-            padding-right: 10px;
+            padding-right: 10%;
         }
         p{
             text-decoration: none;
