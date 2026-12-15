@@ -1020,18 +1020,7 @@ p{
     }
 } */
 
-.footeralt{
-    grid-area: footer;
-    /* bottom: 0; */
-    background-color: #002878;
-    /* height:fit-content */
-    /* align-content: center; */
-    /* overflow: hidden; */
-    /* padding: 30px; */
-    /* padding: 50px; */
-    z-index: 0;
-
-    form{ 
+form{ 
         
         h2{
             font-size: 20px;
@@ -1044,10 +1033,10 @@ p{
         border: 4px solid;
         border-radius: 15px;
         border-color: #242323;
-        width: 50%;
+        width: 60%;
 
         text-align: center;
-        margin-left: 25%;
+        margin-left: 20%;
         background-color: #c2dbeb;
         padding-bottom: 3px;
 
@@ -1067,6 +1056,49 @@ p{
         background-color: #d28e00;
        }
     } 
+
+.preguntasiLFlow{
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    .preguntasForm{
+        width: 40%;
+        flex-wrap: wrap;
+    }
+    .preguntasBox{
+        width: 40%;
+    }
+    .preguntasSubmitBtn{
+        width: 20%;
+        padding: 5px;
+    }
+    input[type=text]{
+        width: 100%;
+        /* padding: 0px */
+    }
+    input[type=submit]{
+        width:100%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        align-items: center;
+    }
+    /* flex-direction: row; */
+    
+}
+
+
+.footeralt{
+    grid-area: footer;
+    /* bottom: 0; */
+    background-color: #002878;
+    /* height:fit-content */
+    /* align-content: center; */
+    /* overflow: hidden; */
+    /* padding: 30px; */
+    /* padding: 50px; */
+    z-index: 0;
+
+    
 
     .infoiii{
         text-align: center;
