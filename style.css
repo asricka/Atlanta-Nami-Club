@@ -1038,7 +1038,7 @@ form{
         text-align: center;
         margin-left: 20%;
         background-color: #c2dbeb;
-        padding-bottom: 3px;
+        /* padding-bottom: 3px; */
 
        input[type=text]{
         align-items: left;
@@ -1058,8 +1058,10 @@ form{
     } 
 
 .preguntasiLFlow{
+    padding: 5px;
     display: flex;
     align-items: center;
+    align-content: center;
     overflow: hidden;
     .preguntasForm{
         width: 40%;
@@ -1078,8 +1080,8 @@ form{
     }
     input[type=submit]{
         width:100%;
-        padding-top: 10px;
-        padding-bottom: 10px;
+        padding-top: 6px;
+        padding-bottom: 6px;
         align-items: center;
     }
     /* flex-direction: row; */
@@ -1101,11 +1103,17 @@ form{
     
 
     .infoiii{
-        text-align: center;
+        /* text-align: center; */
         padding-top: 20px;
+        display: flex;
+        /* margin-left: 30%; */
+        /* transform: translate(-50%,-50%); */
+        /* float: center; */
         ul{
             list-style: none;
             display: inline-block;
+            /* padding-left: 10%; */
+            padding-right: 10px;
         }
         p{
             text-decoration: none;
