@@ -181,21 +181,24 @@ header{
             text-overflow: wrap;
             /* margin-left: 7%; */
             margin-right: 7%;
-            /* height: 20.3%; */
+            height: 20.3%;
             text-align: left;
             /* background-color:#c2dbeb; */
             h3{
                 color: #000000;
                 float: left;
                 top: 0;
+                
             }
+            align-content: center;
             p{
                 color: #000000;
-                /* align-content: center; */
+                text-align: center;
             }
-            /* position: relative; */
-            /* top: 25%; */
-            /* transform: translate(-50%,-50%); */
+            position: relative; 
+            top: 25%;
+            left: 25%;
+            transform: translate(-50%,-50%);
         }
 
         
